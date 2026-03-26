@@ -1,0 +1,39 @@
+{
+  "heading": "G9_Subject Verb Agreement - II(Writing)",
+  "topics": [
+    {
+      "heading": "Subject Verb Agreement - II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Minutiae”,<br> which means - Small, precise, or trivial details of something.",
+          "text_area": "",
+          "answer": ["The historian spent hours examining the minutiae of the ancient manuscript, noting every faded letter and marginal note."]
+        },
+        
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Aplomb”,<br> which means - Self‑confidence or assurance, especially when handling difficult situations.",
+          "text_area": "",
+          "answer": ["Despite the unexpected technical glitch, the speaker handled the situation with aplomb, keeping the audience engaged and calm."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Maculations”,<br> which means - Spots, stains, or blemishes (often used in biological or literary contexts).",
+          "text_area": "",
+          "answer": ["The biologist identified the bird species by the distinctive maculations on its feathers, which looked like scattered ink spots."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>The passage below contains several subject-verb agreement errors.</b> <br>Read the passage carefully, rewrite the corrected passage, then mention the corrections you made.<br>The majority of the doctors was satisfied with the patient's recovery. Forty-eight hours were all it took for the fever to break completely. The information provided by the nurses were unclear at first. The tweezers used during the procedure was sterilised beforehand. A significant minority have questioned the treatment plan. Six hundred dollars were charged for the overnight stay. The majority of the equipment were cleaned after every use. The evidence of improvement were visible by the second day. The patient's glasses was found on the floor beside the bed. A 25% minority has argued that the medication was unnecessary. The knowledge the young doctors displayed were extraordinary. The pliers in the maintenance room was left unlocked. The nurse entered the room, checked the chart, and walk to the window. The luggage the patient brought were left in the corner untouched.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
